@@ -16,6 +16,11 @@ Na de briefing heb ik gezamenlijk met mijn groepje een debriefing geschreven en 
 
 ## Debriefing:
 
+<details>
+<summary> Hier vind je de gehele briefing</summary>
+...
+</details>
+
 <img width="627" alt="Schermafbeelding 2023-09-29 om 15 20 29" src="https://github.com/Naddybs/the-client-website-FUNDA/assets/144009698/24f69919-09c8-43c7-b7c0-2a5d0c7bb7d2">
 
 
