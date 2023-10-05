@@ -195,8 +195,6 @@ Zo zie je dat er verschillende informatie naar boven komt. Dingen als de prijs, 
 </details>
 
 
-[DeBriefing_Funda.pdf](https://github.com/Naddybs/the-client-website-FUNDA/files/12765880/DeBriefing_Funda.pdf)
-
 Hier hebben wij als volgt een terugkoppeling op gekregen van de opdrachtgevers:
 
 <img width="441" alt="Schermafbeelding 2023-09-29 om 15 24 48" src="https://github.com/Naddybs/the-client-website-FUNDA/assets/144009698/6b4777f0-1686-4646-bce5-e35788b3fb7d">
