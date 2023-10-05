@@ -14,6 +14,7 @@ Onze brainstormsessies hebben geresulteerd in de eerste schetsen en concepten vo
 
 <details>
 <summary>schetsen</summary>
+
 ![IMG_8814](https://github.com/Naddybs/the-client-website-FUNDA/assets/144009698/13d5a1ef-bb62-48fb-a451-2147d30c4694)
 
-</details
+</details>
