@@ -2,9 +2,11 @@ Welcome to the the-client-website wiki!
 
 Sprint 2 - The Client
 
-In deze sprint werk ik samen met Nadira, Riley, Sascha & Jasper aan een opdracht van [[Funda](https://www.funda.nl/)](https://www.funda.nl/). Funda is een platform waar je huizen, panden, parkeerplekken kan vinden om te kopen, huren of zelfs verkopen of verhuren. Zij hebben ons de opdracht gegeven om hun saved houses pagina aan te passen. Deze pagina staat ookwel bekend als de bewaarde huizen pagina. De naam verklapt het al, maar je kan op deze pagina dus alle huizen opslaan die jou als gebruiker bevallen.
+In deze sprint werken Nadira, Riley, Sascha, en Jasper samen aan een opdracht van Funda. Funda is een platform dat gebruikers in staat stelt om huizen, panden en parkeerplekken te vinden voor koop, huur, verkoop of verhuur. De opdracht die Funda aan ons team heeft gegeven is om hun bewaarde huizen-pagina aan te passen/herontwerpen. Deze pagina biedt de gebruikers de mogelijkheid on huizen op te slaan die hun interesse wekken.
 
-Echter heeft Funda ons de opdracht gegeven om deze pagina op een nieuwe manier te vormgeven. Zij willen een meer collaboratief design waarbij je asynchroon met andere gebruikers bewaared huizen kan delen.
+Funda heeft het ons team de specifieke taak gegeven om deze pagina te herontwerpen. Het doel is om een meer collaboratief ontwerp te creëren, waarbij gebruikers asynchroon bewaarde huizen kunnen delen met anderen. Dit nieuwe 
+
+Echter heeft Funda ons de opdracht gegeven om deze pagina op een nieuwe manier te vormgeven. Zij willen een meer collaboratief design waarbij je asynchroon met andere gebruikers bewaarde huizen kan delen. Dit nieuwe ontwerp zal het delen en samenwerken tussen gebruikers verbeteren.
 
 ## Navigeer door deze wiki heen. 
 
