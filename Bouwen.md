@@ -41,8 +41,111 @@ Aanbevolen:
 </details>
 <details>
 <summary>Sammy</summary>
-Sammy's code conventies:
 
+1. maak gebruik van tabs wanneer je aan een nieuwe property start. 
+
+```css
+#selector-3 {
+    background: #fff;
+    color: #000;
+}
+```
+
+2. Voor heb gebruik van meerdere selectoren, benoem je ze allemaal op een nieuwe regel.
+    
+    Juist
+    
+    ```css
+    #selector-1,
+    #selector-2,
+    #selector-3 {
+        background: #fff;
+        color: #000;
+    }
+    ```
+    
+    Onjuist
+    
+    ```css
+    #selector-1, #selector-2, #selector-3 {
+        background: #fff;
+        color: #000;
+        }
+    
+    #selector-1 { background: #fff; color: #000; }
+    ```
+    
+
+3. Gebruik geen hoofdletters en kapitalen gebruiken in je code
+    
+    juist
+    
+    ```css
+    #selector-1 {
+        background: #fff;
+        display: block;
+        margin: 0;
+        margin-left: 20px;
+    }
+    
+    ```
+    
+    Onjuist
+    
+    ```css
+    #selector-1 {
+        background:#FFFFFF;
+        display: BLOCK;
+        margin-left: 20PX;
+        margin: 0;
+    }
+    ```
+    
+4. Zorg dat er een regel zit tussen een nieuwe property
+    
+    juist
+    
+    ```css
+    .avatar {
+      border-radius: 50%;
+      border: 2px solid white;
+    }
+    
+    .one,
+    .selector,
+    .per-line {
+      // ...
+    }
+    
+    ```
+    
+    onjuist
+    
+    ```css
+    .avatar{
+        border-radius:50%;
+        border:2px solid white; }
+    .no, .nope, .not_good {
+        // ...
+    }
+    #lol-no {
+      // ...
+    }
+    ```
+    
+5. Elementen moeten op een juiste manier worden afgesloten
+    
+    juist
+    
+    ```css
+    <br/>
+    ```
+    
+    onjuist
+    
+    ```css
+    <br />
+    ```
 </details>
 
 </details>
