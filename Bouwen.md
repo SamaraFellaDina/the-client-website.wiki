@@ -14,7 +14,7 @@ Alle conventies per persoon zijn hieronder te zien.
 
 <details>
 <summary>Sascha</summary>
-Sascha's code conventies
+Sascha's code conventies:
 
 1. Zorg ervoor dat je de namen van de classes zo kort mogelijk houdt. Het moet echter niet zo zijn dat de namen zo kort worden dat het niet meer duidelijk is wat ermee bedoeld wordt. Op deze manier wordt de code zowel begrijpelijk en efficient. Een voorbeeld is '.navigation'. Dit kan makkelijk afgekort worden naar .nav en dan is het nog steeds duidelijk wat voor selector het is. Wanneer je '.author' afkort naar '.atr' is het helemaal niet zo duidelijk, want atr kan voor heel veel verschillende dingen staan.
 
@@ -37,6 +37,31 @@ Niet aanbevolen:
 Aanbevolen:
 ```<a href="recommendations/">All recommendations</a>```
 
+
+</details>
 <details>
 <summary>Sammy</summary>
-Sammy's code conventies
+Sammy's code conventies:
+
+</details>
+
+</details>
+<details>
+<summary>Nadira</summary>
+Nadira's code conventies:
+
+</details>
+
+</details>
+<details>
+<summary>Riley</summary>
+Rileys code conventies:
+
+</details>
+
+</details>
+<details>
+<summary>Jasper</summary>
+Jaspers code conventies:
+
+</details>
