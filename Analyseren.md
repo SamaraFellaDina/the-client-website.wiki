@@ -13,8 +13,32 @@ Onze brainstormsessies hebben geresulteerd in de eerste schetsen en concepten vo
 <img width="536" alt="Schermafbeelding 2023-09-29 om 15 40 42" src="https://github.com/Naddybs/the-client-website-FUNDA/assets/144009698/88fb3794-439b-4797-b7da-44b460f75b22">
 
 <details>
-<summary>schetsen</summary>
+<summary>schetsen van Nadira</summary>
 
 ![IMG_8814](https://github.com/Naddybs/the-client-website-FUNDA/assets/144009698/13d5a1ef-bb62-48fb-a451-2147d30c4694)
+
+</details>
+
+<details>
+<summary>schetsen van Sammy</summary>
+
+
+</details>
+
+<details>
+<summary>schetsen van Sascha</summary>
+
+
+</details>
+
+<details>
+<summary>schetsen van Riley</summary>
+
+
+</details>
+
+<details>
+<summary>schetsen van Jasper</summary>
+
 
 </details>
