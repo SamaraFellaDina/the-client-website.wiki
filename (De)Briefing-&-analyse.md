@@ -201,6 +201,21 @@ Dit is de pagina waar alle bewaarde advertenties worden opgeslagen.
 
 Zo zie je dat er verschillende informatie naar boven komt. Dingen als de prijs, de makelaar, de straat en de postcode.
 
+# feedback
+Nadat we de gehele briefing hebben opgesteld, hebben wij een mail verstuurd. 
+
+<img width="627" alt="Schermafbeelding 2023-09-29 om 15 20 29" src="https://github.com/Naddybs/the-client-website-FUNDA/assets/144009698/24f69919-09c8-43c7-b7c0-2a5d0c7bb7d2">
+
+Hier hebben wij als volgt een terugkoppeling op gekregen van de opdrachtgevers:
+
+<img width="441" alt="Schermafbeelding 2023-09-29 om 15 24 48" src="https://github.com/Naddybs/the-client-website-FUNDA/assets/144009698/6b4777f0-1686-4646-bce5-e35788b3fb7d">
+
+**Wij hadden beter kunnen kijken naar:**
+* Verdiepen in de uitgebreide functies in de uster stories. 
+* Er worden soms concrete oplossingen genoemd. Hierover hadden wij beter kunnen brainstormen
+* De volgende keer moeten wij een duidelijkere tijdlijn hanteren
+* Beter verdiepen in de specifiekere doelgroepen
+
 ## Debriefing:
 
 <details>
