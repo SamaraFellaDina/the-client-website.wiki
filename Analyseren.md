@@ -21,6 +21,14 @@ Onze brainstormsessies hebben geresulteerd in de eerste schetsen en concepten vo
 
 <details>
 <summary>schetsen van Sammy</summary>
+Er moesten naar verschillende schetsen worden gekeken. Naar het model zelf, maar ook naar de wireframes van het allemaal. Na de briefing te hebben geanalyseerd en de debriefing te hebben gemaakt. Heb ik een goed inzicht gekregen over de pagina zelf. Ik heb namelijk goed gekeken naar de huidige functies van de pagina en die meegenomen in de schetsen, aangezien die ook in betrekkeing komen in de genoemde user stories. 
+
+<img width="460" alt="Schets 1" src="https://i.imgur.com/CnT6GHt.jpg">
+
+Hier zie je een van de eerdere schetsen die ik heb gemaakt. Ik heb hier naar de interface gekeken die ik bij de user stories vond passen. Waarna ik ook een breakdown schets heb gemaakt.
+
+<img width="460" alt="Schets 1" src="https://i.imgur.com/sAOO21a.jpg">
+
 
 
 </details>
