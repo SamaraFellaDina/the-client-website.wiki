@@ -200,7 +200,12 @@ Hier zie je de pagina waar de advertenties oorspronkelijk komen te staan.
 Dit is de pagina waar alle bewaarde advertenties worden opgeslagen.
 
 Zo zie je dat er verschillende informatie naar boven komt. Dingen als de prijs, de makelaar, de straat en de postcode.
+# mindmap
+In deze fase hebben we ook een mindmap gemaakt om onze gedachten te structureren en verschillende aspecten van het project te visualiseren. We hebben brainstormsessies gehouden om creatieve ideeën te bedenken voor het ontwerp van onze website.
 
+Onze brainstormsessies hebben geresulteerd in de eerste schetsen en concepten voor de website.
+
+<img width="536" alt="Schermafbeelding 2023-09-29 om 15 40 42" src="https://github.com/Naddybs/the-client-website-FUNDA/assets/144009698/88fb3794-439b-4797-b7da-44b460f75b22">
 # feedback
 Nadat we de gehele briefing hebben opgesteld, hebben wij een mail verstuurd. 
 
