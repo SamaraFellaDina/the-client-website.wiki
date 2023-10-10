@@ -1,5 +1,3 @@
-# (De)Briefing
-
 De projectbriefing vond plaats op 25 september 2023. Tijdens deze sessie kwam het projectteam bijeen om de doelstellingen en belangrijkste belangrijke mijlpalen van het project te bespreken. De briefing diende als een gelegenheid om te zorgen voor een duidelijk begrip van de projectverwachtingen.
 
 Hierin zijn de volgende punten besproken:
