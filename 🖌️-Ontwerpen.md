@@ -1,16 +1,5 @@
-# Analyseren
 
-In de analysefase van dit project hebben we ons voorbereid om een basis te leggen voor het ontwerpen van onze website. Deze fase omvatte een briefing, debriefing, het maken van een mindmap, en brainstormsessies om onze ideeën te verkennen.
-
-*Zie briefing + debriefing*
-
-### Mindmap en Brainstormsessies
-
-In deze fase hebben we ook een mindmap gemaakt om onze gedachten te structureren en verschillende aspecten van het project te visualiseren. We hebben brainstormsessies gehouden om creatieve ideeën te bedenken voor het ontwerp van onze website.
-
-Onze brainstormsessies hebben geresulteerd in de eerste schetsen en concepten voor de website.
-
-<img width="536" alt="Schermafbeelding 2023-09-29 om 15 40 42" src="https://github.com/Naddybs/the-client-website-FUNDA/assets/144009698/88fb3794-439b-4797-b7da-44b460f75b22">
+Na de analyse fase zijn we overgegaan tot het ontwerpen van de redesign. Het ontwerpproces omvatte het maken van wireframes en schetsen van de nieuwe interface voor de Saved Houses-sectie. Hier hebben we nagedacht over de gebruikerservaring, de indeling van de webpagina en eventuele nieuwe functies die we willen introduceren.
 
 <details>
 <summary>schetsen van Nadira</summary>
