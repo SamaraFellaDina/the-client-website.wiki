@@ -10,6 +10,7 @@ Na de analyse fase zijn we overgegaan tot het ontwerpen van de redesign. Het ont
 
 <details>
 <summary>schetsen van Sammy</summary>
+
 Er moesten naar verschillende schetsen worden gekeken. Naar het model zelf, maar ook naar de wireframes van het allemaal. Na de briefing te hebben geanalyseerd en de debriefing te hebben gemaakt. Heb ik een goed inzicht gekregen over de pagina zelf. Ik heb namelijk goed gekeken naar de huidige functies van de pagina en die meegenomen in de schetsen, aangezien die ook in betrekkeing komen in de genoemde user stories. 
 
 <img width="460" alt="Schets 1" src="https://i.imgur.com/CnT6GHt.jpg">
@@ -17,6 +18,18 @@ Er moesten naar verschillende schetsen worden gekeken. Naar het model zelf, maar
 Hier zie je een van de eerdere schetsen die ik heb gemaakt. Ik heb hier naar de interface gekeken die ik bij de user stories vond passen. Waarna ik ook een breakdown schets heb gemaakt.
 
 <img width="460" alt="Schets 1" src="https://i.imgur.com/sAOO21a.jpg">
+
+Waarna de schetsen volgde met een wireframe schets
+
+<img width="460" alt="Schets 1" src="https://i.imgur.com/rnHGUmC.jpg">
+
+Later heb ik ook prototypes gemaakt in XD om een goede impressie te krijgen van het ontwerp
+
+<img width="460" alt="Schets 1" src="https://i.imgur.com/qpP9rhS.png">
+
+Waarna ik daar nog een duidelijke breakdown schets van heb gemaakt om goed te zien uit welke elementen de schets bestaat
+
+<img width="460" alt="Schets 1" src="https://i.imgur.com/oUGz5uQ.jpg">
 
 
 
