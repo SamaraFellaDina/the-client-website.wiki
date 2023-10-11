@@ -208,8 +208,7 @@ Onze brainstormsessies hebben geresulteerd in de eerste schetsen en concepten vo
 # feedback
 Nadat we de gehele briefing hebben opgesteld, hebben wij een mail verstuurd. 
 
-
-
+<img width="627" alt="Schermafbeelding 2023-09-29 om 15 20 29" src="https://github.com/Naddybs/the-client-website-FUNDA/assets/144009698/24f69919-09c8-43c7-b7c0-2a5d0c7bb7d2">
 
 Hier hebben wij als volgt een terugkoppeling op gekregen van de opdrachtgevers:
 
