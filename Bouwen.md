@@ -178,3 +178,9 @@ Rileys code conventies:
 Jaspers code conventies:
 
 </details>
+
+## gekozen code conventies
+Nadat wij allemaal voorbeelden en regels hebben opgezocht die ons geschikt lijken voor onze eigen conventie, hebben wij uiteindelijk de volgende regels meegenomen in onze eigen code. 
+
+## gebruikte code
+Hieronder kan je een voorbeeld zien van een van de lijnen code waarin deze regels in voorkomen.
