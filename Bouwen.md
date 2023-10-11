@@ -151,6 +151,7 @@ Aanbevolen:
 <details>
 <summary>Nadira</summary>
 Nadira's code conventies:
+
 1. Identatie; het gebruik van consistente layout, dus bijvoorbeeld 2 spaties om je code leesbaar te houden.
 
 2. Namen van classes en ID's; Duidelijke en beschrijvende namen aan mijn HTML-elementen geven om de structuur van mijn pagina gemakkelijker te begrijpen. Bijvoorbeeld, de kop van mijn pagina aangeven met een 'Header'
