@@ -25,7 +25,6 @@ Sascha's code conventies:
 3. Gebruik een spatie nadat 
 Gebruik een spatie na de dubbele punt van de naam van een property. Gebruik om consistentieredenen altijd één spatie tussen eigenschap en waarde (maar geen spatie tussen eigenschap en dubbele punt). Doe dus niet dit: font-weight:bold;, maar dit: font-weight: bold;
 
-
 4. Gebruik enkele ('') in plaats van dubbele ("") aanhalingstekens voor attribuut selectoren en property waarden. Gebruik geen aanhalingstekens in URI-waarden (url()).
 Uitzondering: als je de @charset-regel moet gebruiken, gebruik dan dubbele aanhalingstekens: [enkele aanhalingstekens zijn dan niet toegestaan]. Voorbeeld in de html: niet "open sans", maar 'open sans'.
 
