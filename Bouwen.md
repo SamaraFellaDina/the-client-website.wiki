@@ -172,12 +172,48 @@ Nadira's code conventies:
 
 1. **Consistente indentatie en opmaak:**
    - Ik heb de HTML- en CSS-code netjes geïmplementeerd en gestructureerd, wat de leesbaarheid en onderhoudbaarheid verbetert.
+<details>
+<summary>Voorbeeld</summary>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funda Bewaarde Huizen</title>
+    <link rel="stylesheet" href= "styles/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+  </head>
+
+  <body id="basic-layout-1">
+    <header>
+      <img src="assets/Logo's/01-funda-Orange.svg" alt="logo funda" class="funda-logo">
+      <nav>
+          <ul class="navlist-left">
+              <li class="navlist-left-menu"><a href="#">Menu</a></li>
+              <li class="sidebarmenu"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="30" viewBox="0 -960 960 960" width="27"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+          </ul>
+    
+          <ul class="navlist-right">
+              <li><a href="#">Mijn huis</a></li>
+              <li><a href="#">Profiel</a></li>
+          </ul>
+      </nav>
+    </header>
+</details>
 
 2. **Duidelijke bestandsnamen en mappenstructuur:**
    - Ik heb zinvolle bestandsnamen gebruikt en een goed georganiseerde mappenstructuur opgezet, wat de projectorganisatie ten goede komt.
 
+
 3. **Externe lettertypen geïntegreerd:**
    - Ik heb een succesvol externe lettertypen (Google Fonts) geïntegreerd in mijn HTML, waardoor je verschillende lettertypen in je ontwerp kunt gebruiken.
+
+<details>
+<summary>Voorbeeld</summary>
+ 
+```html
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+```
+
+</details>
 
 4. **Consistent kleurenpalet gebruikt:**
    - Ik heb consequent dezelfde kleuren gebruikt in mijn ontwerp, zoals de blauwe kleur kenmerkend van uit Funda die dat ook gebruikt voor de huis namen, wat zorgt voor een uniform visueel uiterlijk.
@@ -185,8 +221,28 @@ Nadira's code conventies:
 5. **Doordachte class naming-conventie:**
    - Ik heb duidelijke en betekenisvolle klassenamen gebruikt voor HTML-elementen en CSS-regels, waardoor anderen gemakkelijk de structuur van mijn document kunnen begrijpen en wijzigingen kunnen aanbrengen.
 
+<details>
+<summary>Voorbeeld</summary>
+ 
+```html
+<div class="house-text">
+        <div class="ht1"><h4>Saschaweg 20</h4></div>
+        <div class="ht2"><p>$1.600 /maand <br> 1037 RK Zaandam</p></div>
+    </section>
+    <section class="sec8">
+      <img
+        src="assets/brabant huis.jpg"
+        alt="funda_4"
+        width="150"
+        height="150"
+        class="image-with-text"
+      />
+
+```
 
 </details>
+
+
 
 
 <details>
