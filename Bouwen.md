@@ -193,8 +193,8 @@ In de JavaScript-code worden event listeners gebruikt om interacties aan de webs
 
 </details>
 
-## gekozen code conventies
+## Gekozen code conventies
 Nadat wij allemaal voorbeelden en regels hebben opgezocht die ons geschikt lijken voor onze eigen conventie, hebben wij uiteindelijk de volgende regels meegenomen in onze eigen code. 
 
-## gebruikte code
+## Gebruikte code
 Hieronder kan je een voorbeeld zien van een van de lijnen code waarin deze regels in voorkomen.
