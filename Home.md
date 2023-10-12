@@ -16,7 +16,7 @@ Funda heeft ons team de specifieke taak gegeven om deze pagina te herontwerpen. 
 
 * [Testen](https://github.com/SamaraFellaDina/the-client-website/wiki/Testen)
 
-* [Presentatie]()
+* [Feedback](https://github.com/SamaraFellaDina/the-client-website/wiki/Feedback-opdrachtgever)
 
 ## Navigeer door deze Repository heen.
 
