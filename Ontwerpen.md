@@ -49,7 +49,7 @@ Waarna ik daar nog een duidelijke breakdown schets van heb gemaakt om goed te zi
 
 <details>
 <summary>schetsen van Jasper</summary>
-![](https://i.imgur.com/lmEp3P3.jpg)
+<img width="460" src="https://i.imgur.com/lmEp3P3.jpg">
 
 
 
