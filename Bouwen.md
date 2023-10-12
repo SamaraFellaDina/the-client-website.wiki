@@ -175,7 +175,21 @@ Rileys code conventies:
 </details>
 <details>
 <summary>Jasper</summary>
-Jaspers code conventies:
+### CSS Grid Layout
+In de CSS wordt een consistent gebruik van de CSS Grid Layout-conventie gevolgd voor de indeling van de webpagina. Dit wordt gedaan door het definiëren van het raster met `grid-template-columns` en `grid-template-areas`.
+
+### Font-familie
+In de CSS wordt een aangepaste lettertypefamilie gedefinieerd met `@font-face` voor het lettertype "ProximaNova". Dit helpt bij het handhaven van een consistente typografie op de website.
+
+### Responsive Design
+Er is een media query gebruikt om de lay-out van de website aan te passen aan verschillende schermgroottes. Dit zorgt voor een responsief ontwerp dat goed werkt op zowel grote als kleine schermen.
+
+### CSS Selectors
+Er wordt gebruik gemaakt van verschillende CSS-selectors zoals elementselectoren (`body`, `header`, `li`), klassenselectoren (`.navlist-left`, `.like`), en ID-selectoren (`#aantal-huizen`). Dit helpt bij het toepassen van stijlen op specifieke elementen.
+
+### JavaScript Event Listeners
+In de JavaScript-code worden event listeners gebruikt om interacties aan de website toe te voegen. Deze worden op de juiste manier toegepast op elementen, zoals mouseover- en click-events voor de "like"-knoppen en "sidebarmenu"-knoppen, wat zorgt voor interactiviteit en een betere gebruikerservaring.
+
 
 </details>
 
