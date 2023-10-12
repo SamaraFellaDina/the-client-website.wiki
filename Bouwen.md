@@ -167,7 +167,24 @@ Nadira's code conventies:
 
 <details>
 <summary>Riley</summary>
-Rileys code conventies:
+
+## Codeconventies die ik heb toegepast:
+
+1. **Consistente indentatie en opmaak:**
+   - Ik heb de HTML- en CSS-code netjes geïmplementeerd en gestructureerd, wat de leesbaarheid en onderhoudbaarheid verbetert.
+
+2. **Duidelijke bestandsnamen en mappenstructuur:**
+   - Ik heb zinvolle bestandsnamen gebruikt en een goed georganiseerde mappenstructuur opgezet, wat de projectorganisatie ten goede komt.
+
+3. **Externe lettertypen geïntegreerd:**
+   - Ik heb een succesvol externe lettertypen (Google Fonts) geïntegreerd in mijn HTML, waardoor je verschillende lettertypen in je ontwerp kunt gebruiken.
+
+4. **Consistent kleurenpalet gebruikt:**
+   - Je hebt consequent dezelfde kleuren gebruikt in je ontwerp, zoals de oranje kleur voor de header en de blauwe kleur voor gelabelde links, wat zorgt voor een uniform visueel uiterlijk.
+
+5. **Doordachte class naming-conventie:**
+   - Je hebt duidelijke en betekenisvolle klassenamen gebruikt voor HTML-elementen en CSS-regels, waardoor anderen gemakkelijk de structuur van je document kunnen begrijpen en wijzigingen kunnen aanbrengen.
+
 
 </details>
 
