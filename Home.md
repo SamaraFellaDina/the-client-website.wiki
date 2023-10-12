@@ -12,11 +12,11 @@ Funda heeft ons team de specifieke taak gegeven om deze pagina te herontwerpen. 
 
 * [Bouwen](https://github.com/SamaraFellaDina/the-client-website/wiki/Bouwen)
 
-* [Integreren](https://github.com/SamaraFellaDina/the-client-website/wiki/Integreren)
-
 * [Feedback opdrachtgever](https://github.com/SamaraFellaDina/the-client-website/wiki/Feedback-opdrachtgever)
 
-* [Ontwerp](https://github.com/SamaraFellaDina/the-client-website/wiki/Ontwerpen)
+* [Integreren](https://github.com/SamaraFellaDina/the-client-website/wiki/Integreren)
+
+* [Ontwerpen](https://github.com/SamaraFellaDina/the-client-website/wiki/Ontwerpen)
 
 ## Navigeer door deze Repository heen.
 
