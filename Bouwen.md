@@ -165,16 +165,16 @@ Nadira's code conventies:
 
 </details>
 
-</details>
 <details>
 <summary>Riley</summary>
 Rileys code conventies:
 
 </details>
 
-</details>
+
 <details>
 <summary>Jasper</summary>
+
 ### CSS Grid Layout
 In de CSS wordt een consistent gebruik van de CSS Grid Layout-conventie gevolgd voor de indeling van de webpagina. Dit wordt gedaan door het definiëren van het raster met `grid-template-columns` en `grid-template-areas`.
 
