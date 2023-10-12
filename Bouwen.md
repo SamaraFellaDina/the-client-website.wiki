@@ -195,17 +195,241 @@ Nadira's code conventies:
 ### CSS Grid Layout
 In de CSS wordt een consistent gebruik van de CSS Grid Layout-conventie gevolgd voor de indeling van de webpagina. Dit wordt gedaan door het definiëren van het raster met `grid-template-columns` en `grid-template-areas`.
 
-### Font-familie
+<details>
+<summary>Voorbeeld</summary>
+
+```css
+body {
+  background-color: rgba(255, 255, 255, 255);
+  display: grid;
+  grid-template-columns: 1fr 3fr 0.5fr 3fr 1fr;
+  grid-template-rows: 0.5fr 0.25fr 0.125fr 0.125fr 0.125fr 0.125fr 0.125fr 0.125fr 1fr 1fr 1fr 1fr;
+  grid-gap: 1rem;
+  grid-template-areas:
+    "header header header header header"
+    ". h1 h1 h1 ."
+    ". sec1 sec1 sec1 ."
+    ". sec2 sec2 sec2 ."
+    ". sec3 sec3 sec3 ."
+    ". sec4 sec4 sec4 ."
+    ". div div div ."
+    ". h2 h2 h2 ."
+    ". sec5 sec5 sec5 ."
+    ". sec6 sec6 sec6 ."
+    ". sec7 sec7 sec7 ."
+    ". sec8 sec8 sec8 .";
+  font-family: sans-serif;
+  margin: 0;
+  overflow-x: hidden;
+}
+```
+
+</details>
+
+### Externe Font-familie
 In de CSS wordt een aangepaste lettertypefamilie gedefinieerd met `@font-face` voor het lettertype "ProximaNova". Dit helpt bij het handhaven van een consistente typografie op de website.
+
+<details>
+<summary>Voorbeeld</summary>
+
+```css
+@font-face {
+  font-family: "ProximaNova";
+  src: url(../assets/Fonts/ProximaNova-Regular_2607783814[2260].otf);
+}
+```
+
+</details>
 
 ### Responsive Design
 Er is een media query gebruikt om de lay-out van de website aan te passen aan verschillende schermgroottes. Dit zorgt voor een responsief ontwerp dat goed werkt op zowel grote als kleine schermen.
 
+<details>
+<summary>Voorbeeld</summary>
+
+```css
+@media (min-width: 1125px) {
+  body {
+    background-color: rgba(255, 255, 255, 255);
+    display: grid;
+    grid-template-columns: 2fr 3fr 0.5fr 3fr 2fr;
+    grid-template-rows: 0.5fr 0.25fr 0.25fr 0.25fr 0fr 0.25fr 1fr 1fr;
+    grid-gap: 0.5rem;
+    grid-template-areas:
+      "header header header header header"
+      ". h1 h1 h1 ."
+      ". sec1 . sec2 ."
+      ". sec3 . sec4 ."
+      ". div div div ."
+      ". h2 h2 h2 ."
+      ". sec5 . sec7 ."
+      ". sec6 . sec8 .";
+    font-family: sans-serif;
+    margin: 0;
+  }
+
+  .house-text {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 0.5fr 1fr;
+    border: 0 solid rgba(255, 255, 255, 0);
+    background-color: unset;
+    grid-gap: 0rem;
+    grid-template-areas:
+      "ht1 ht1 like"
+      "ht2 popup popup";
+    font-family: sans-serif;
+    margin: 0;
+  }
+
+  .ht1 h4 {
+    margin-left: 1rem;
+    color: #0071b3;
+  }
+}
+
+```
+
+</details>
+
 ### CSS Selectors
-Er wordt gebruik gemaakt van verschillende CSS-selectors zoals elementselectoren (`body`, `header`, `li`), klassenselectoren (`.navlist-left`, `.like`), en ID-selectoren (`#aantal-huizen`). Dit helpt bij het toepassen van stijlen op specifieke elementen.
+Er wordt gebruik gemaakt van verschillende CSS-selectors zoals elementselectoren (`body`, `header`, `li`), klassenselectoren (`.popup`, `.like`), en ID-selectoren (`#aantal-huizen`). Dit helpt bij het toepassen van stijlen op specifieke elementen.
+
+<details>
+<summary>Voorbeeld</summary>
+
+```css
+.house-text {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 0.5fr 1fr 1fr;
+  border: 0 solid rgba(255, 255, 255, 0);
+  background-color: unset;
+  grid-gap: 0rem;
+  grid-template-areas:
+    "ht1 ht1 ht1 like"
+    "ht2 ht2 ht2 ht2"
+    "popup popup popup popup";
+  font-family: sans-serif;
+  margin: 0;
+}
+
+.ht1 {
+  grid-area: ht1;
+  border: 0 solid rgba(255, 255, 255, 0);
+  background-color: unset;
+}
+
+.ht1 h4 {
+  color: #0071b3;
+}
+
+.like {
+  position: relative;
+  justify-self: right;
+  grid-area: like;
+  background-color: lime;
+  border-radius: 50%;
+  right: 0;
+  width: 1.5em;
+  height: 1.5em;
+  margin-right: 1em;
+  margin-top: 1em;
+}
+
+.popup {
+  position: relative;
+  display: none;
+  background-color: greenyellow;
+  z-index: 10;
+  border: rgba(0, 0, 0, 0);
+  margin-right: 0.5em;
+  margin-bottom: 0.5em;
+  grid-area: popup;
+  height: 75%;
+}
+
+.like:hover {
+  position: relative;
+  justify-self: right;
+  border-radius: 50%;
+  right: 0;
+  width: 1.5em;
+  height: 1.5em;
+  background-color: greenyellow;
+}
+```
+
+</details>
 
 ### JavaScript Event Listeners
 In de JavaScript-code worden event listeners gebruikt om interacties aan de website toe te voegen. Deze worden op de juiste manier toegepast op elementen, zoals mouseover- en click-events voor de "like"-knoppen en "sidebarmenu"-knoppen, wat zorgt voor interactiviteit en een betere gebruikerservaring.
+
+<details>
+<summary>Voorbeeld</summary>
+
+```javascript
+// Function to show the popup by class name
+function showPopup() {
+  const popups = document.getElementsByClassName("popup");
+  for (const popup of popups) {
+    popup.style.display = "flex";
+  }
+}
+
+// Function to close the popup by class name
+function closePopup() {
+  const popups = document.getElementsByClassName("popup");
+  for (const popup of popups) {
+    popup.style.display = "none";
+  }
+}
+
+function showSidebar() {
+  const sidebar = document.querySelector(".sidebar");
+  sidebar.style.display = "flex";
+}
+function hideSidebar() {
+  const sidebar = document.querySelector(".sidebar");
+  sidebar.style.display = "none";
+}
+
+// Event listener for all frame-view-buttons
+document.querySelectorAll(".like").forEach((button, index) => {
+  button.addEventListener("mouseover", () => {
+    showPopup();
+  });
+});
+
+// Event listener for all frame-view-buttons
+document.querySelectorAll(".like").forEach((button, index) => {
+  button.addEventListener("click", () => {
+    showPopup();
+  });
+});
+
+// Event listener for all frame-view-buttons
+document.querySelectorAll(".like").forEach((button, index) => {
+  button.addEventListener("mouseout", () => {
+    closePopup();
+  });
+});
+
+// Event listener for all frame-view-buttons
+document.querySelectorAll(".sidebarmenu").forEach((button, index) => {
+  button.addEventListener("click", () => {
+    showSidebar();
+  });
+});
+
+// Event listener for all frame-view-buttons
+document.querySelectorAll(".sidebarexit").forEach((button, index) => {
+  button.addEventListener("click", () => {
+    hideSidebar();
+  });
+});
+
+```
 
 
 </details>
