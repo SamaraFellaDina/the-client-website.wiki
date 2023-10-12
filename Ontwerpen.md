@@ -43,8 +43,8 @@ Waarna ik daar nog een duidelijke breakdown schets van heb gemaakt om goed te zi
 
 <details>
 <summary>schetsen van Riley</summary>
-
-
+Tijdens het ontwerp process had ik al snel de layout van de huis kaders op me genomen, ik heb daarna een breakdown schets gemaakt van deze layout. Zo heb ik een goed beeld kunnen creeeren van hoe ik te werk moet gaan tijdens het bouwen van deze kaders.
+<img width="460" src="https://i.imgur.com/5foXJKA.jpg">
 </details>
 
 <details>
