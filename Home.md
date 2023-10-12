@@ -8,7 +8,7 @@ Funda heeft ons team de specifieke taak gegeven om deze pagina te herontwerpen. 
 
 ## Navigeer door deze wiki heen. 
 
-* [Debriefing & analyse](https://github.com/SamaraFellaDina/the-client-website/wiki/(De)Briefing-&-analyse)
+* [(De)-Briefing & Analyse](https://github.com/SamaraFellaDina/the-client-website/wiki/(De)Briefing-&-analyse)
 
 * [Ontwerp](https://github.com/SamaraFellaDina/the-client-website/wiki/Ontwerpen)
 
