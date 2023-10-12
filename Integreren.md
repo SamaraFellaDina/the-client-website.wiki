@@ -75,3 +75,26 @@ document.querySelectorAll(".sidebarexit").forEach((button, index) => {
 
 ```
 </details>
+
+### Uitleg
+
+Zit dit in een mooi markdown block code:
+
+
+
+Hier is de JavaScript-code uitgelegd in een Markdown-codeblok:
+
+
+Deze JavaScript-code definieert verschillende functies en voegt event listeners toe aan specifieke elementen op de webpagina. Hier is een overzicht van wat de code doet:
+
+showPopup(): Deze functie zoekt naar elementen met de class "popup" en stelt hun display-eigenschap in op "flex" om ze zichtbaar te maken.
+
+closePopup(): Deze functie zoekt naar elementen met de class "popup" en stelt hun display-eigenschap in op "none" om ze te verbergen.
+
+showSidebar(): Deze functie zoekt naar een element met de class "sidebar" en stelt zijn display-eigenschap in op "flex" om de zijbalk zichtbaar te maken.
+
+hideSidebar(): Deze functie zoekt naar een element met de class "sidebar" en stelt zijn display-eigenschap in op "none" om de zijbalk te verbergen.
+
+Event Listeners: Verschillende event listeners worden toegevoegd aan elementen met de class "like", "sidebarmenu", en "sidebarexit". Wanneer de gebruiker met de muis over een "like"-element gaat (mouseover), wordt de showPopup()-functie aangeroepen om een popup weer te geven. Als de muis uit het element beweegt (mouseout), wordt de closePopup()-functie aangeroepen om de popup te verbergen. De "sidebarmenu" en "sidebarexit" elementen worden gebruikt om de zijbalk weer te geven en te verbergen wanneer erop wordt geklikt.
+
+Dit script voegt interactieve functies toe aan de webpagina, zoals het tonen van pop-ups en het beheren van de zijbalk, om de gebruikerservaring te verbeteren.
