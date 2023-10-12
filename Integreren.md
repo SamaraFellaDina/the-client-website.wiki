@@ -78,12 +78,6 @@ document.querySelectorAll(".sidebarexit").forEach((button, index) => {
 
 ### Uitleg
 
-Zit dit in een mooi markdown block code:
-
-
-
-Hier is de JavaScript-code uitgelegd in een Markdown-codeblok:
-
 
 Deze JavaScript-code definieert verschillende functies en voegt event listeners toe aan specifieke elementen op de webpagina. Hier is een overzicht van wat de code doet:
 
