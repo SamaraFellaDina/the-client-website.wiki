@@ -14,7 +14,7 @@ Funda heeft ons team de specifieke taak gegeven om deze pagina te herontwerpen. 
 
 * [Bouwen](https://github.com/SamaraFellaDina/the-client-website/wiki/Bouwen)
 
-* [Testen](https://github.com/SamaraFellaDina/the-client-website/wiki/Testen)
+* [Integreren](https://github.com/SamaraFellaDina/the-client-website/wiki/Integreren)
 
 * [Feedback](https://github.com/SamaraFellaDina/the-client-website/wiki/Feedback-opdrachtgever)
 
