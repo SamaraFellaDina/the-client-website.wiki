@@ -488,7 +488,7 @@ document.querySelectorAll(".sidebarexit").forEach((button, index) => {
 
 ```
 
-
+</details>
 </details>
 
 ## Gekozen code conventies
