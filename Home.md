@@ -10,13 +10,13 @@ Funda heeft ons team de specifieke taak gegeven om deze pagina te herontwerpen. 
 
 * [(De)-Briefing & Analyse](https://github.com/SamaraFellaDina/the-client-website/wiki/(De)%E2%80%90Briefing-&-Analyse)
 
-* [Ontwerp](https://github.com/SamaraFellaDina/the-client-website/wiki/Ontwerpen)
-
 * [Bouwen](https://github.com/SamaraFellaDina/the-client-website/wiki/Bouwen)
 
 * [Integreren](https://github.com/SamaraFellaDina/the-client-website/wiki/Integreren)
 
-* [Feedback](https://github.com/SamaraFellaDina/the-client-website/wiki/Feedback-opdrachtgever)
+* [Feedback opdrachtgever](https://github.com/SamaraFellaDina/the-client-website/wiki/Feedback-opdrachtgever)
+
+* [Ontwerp](https://github.com/SamaraFellaDina/the-client-website/wiki/Ontwerpen)
 
 ## Navigeer door deze Repository heen.
 
