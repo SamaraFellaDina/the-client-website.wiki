@@ -180,10 +180,10 @@ Nadira's code conventies:
    - Ik heb een succesvol externe lettertypen (Google Fonts) geïntegreerd in mijn HTML, waardoor je verschillende lettertypen in je ontwerp kunt gebruiken.
 
 4. **Consistent kleurenpalet gebruikt:**
-   - Je hebt consequent dezelfde kleuren gebruikt in je ontwerp, zoals de oranje kleur voor de header en de blauwe kleur voor gelabelde links, wat zorgt voor een uniform visueel uiterlijk.
+   - Ik heb consequent dezelfde kleuren gebruikt in mijn ontwerp, zoals de blauwe kleur kenmerkend van uit Funda die dat ook gebruikt voor de huis namen, wat zorgt voor een uniform visueel uiterlijk.
 
 5. **Doordachte class naming-conventie:**
-   - Je hebt duidelijke en betekenisvolle klassenamen gebruikt voor HTML-elementen en CSS-regels, waardoor anderen gemakkelijk de structuur van je document kunnen begrijpen en wijzigingen kunnen aanbrengen.
+   - Ik heb duidelijke en betekenisvolle klassenamen gebruikt voor HTML-elementen en CSS-regels, waardoor anderen gemakkelijk de structuur van mijn document kunnen begrijpen en wijzigingen kunnen aanbrengen.
 
 
 </details>
