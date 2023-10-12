@@ -50,7 +50,12 @@ Zo heb ik een goed beeld kunnen creeeren van hoe ik te werk moet gaan tijdens he
 
 <details>
 <summary>schetsen van Jasper</summary>
+
 <img width="460" src="https://i.imgur.com/lmEp3P3.jpg">
+
+Een primitieve breakdown schets van de website op mobiel en computer.
+<img width="460" src="https://i.imgur.com/OPgFjOi.jpg">
+
 
 
 
