@@ -495,17 +495,19 @@ document.querySelectorAll(".sidebarexit").forEach((button, index) => {
 Nadat wij allemaal voorbeelden en regels hebben opgezocht die ons geschikt lijken voor onze eigen conventie, hebben wij uiteindelijk de volgende regels meegenomen in onze eigen code. 
 1. Elementen moeten op een juiste manier worden afgesloten
 
- juist
     
-    ```css
+juist
+    
+```
     <br/>
-    ```
+```
     
-    onjuist
-    
-    ```css
+onjuist
+
+```    
     <br />
-    ```
+```
+
 
 
 2. Gebruik HTML voor zijn doel. Gebruik elementen waarvoor ze zijn gemaakt. Gebruik bijvoorbeeld kopelementen voor kopteksten, p-elementen voor alinea's, a-elementen voor ankers, enz. Dit is belangrijk vanwege de toegankelijkheid, het hergebruik en de efficiëntie van de code. 
