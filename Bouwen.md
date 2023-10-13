@@ -494,9 +494,49 @@ document.querySelectorAll(".sidebarexit").forEach((button, index) => {
 ## Gekozen code conventies
 Nadat wij allemaal voorbeelden en regels hebben opgezocht die ons geschikt lijken voor onze eigen conventie, hebben wij uiteindelijk de volgende regels meegenomen in onze eigen code. 
 1. Elementen moeten op een juiste manier worden afgesloten
+
+ juist
+    
+    ```css
+    <br/>
+    ```
+    
+    onjuist
+    
+    ```css
+    <br />
+    ```
+
+
 2. Gebruik HTML voor zijn doel. Gebruik elementen waarvoor ze zijn gemaakt. Gebruik bijvoorbeeld kopelementen voor kopteksten, p-elementen voor alinea's, a-elementen voor ankers, enz. Dit is belangrijk vanwege de toegankelijkheid, het hergebruik en de efficiëntie van de code. 
 3. Consistente indentatie en opmaak:
 Ik heb de HTML- en CSS-code netjes geïmplementeerd en gestructureerd, wat de leesbaarheid en onderhoudbaarheid verbetert.
+4. Gebruik geen hoofdletters en kapitalen gebruiken in je code
+    
+    juist
+    
+    ```css
+    #selector-1 {
+        background: #fff;
+        display: block;
+        margin: 0;
+        margin-left: 20px;
+    }
+    
+    ```
+    
+    Onjuist
+    
+    ```css
+    #selector-1 {
+        background:#FFFFFF;
+        display: BLOCK;
+        margin-left: 20PX;
+        margin: 0;
+    }
+    ```
+
+5. Verder is het belangrijk dat alle id's en classes logische namen krijgen. Het zou dan betekenen dat je dus moet specificeren per onderdeel, zodat alles logisch onder elkaar kan staan
 
 ## Gebruikte code
 Hieronder kan je een voorbeeld zien van een van de lijnen code waarin deze regels in voorkomen.
