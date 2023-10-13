@@ -494,6 +494,9 @@ document.querySelectorAll(".sidebarexit").forEach((button, index) => {
 ## Gekozen code conventies
 Nadat wij allemaal voorbeelden en regels hebben opgezocht die ons geschikt lijken voor onze eigen conventie, hebben wij uiteindelijk de volgende regels meegenomen in onze eigen code. 
 1. Elementen moeten op een juiste manier worden afgesloten
+2. Gebruik HTML voor zijn doel. Gebruik elementen waarvoor ze zijn gemaakt. Gebruik bijvoorbeeld kopelementen voor kopteksten, p-elementen voor alinea's, a-elementen voor ankers, enz. Dit is belangrijk vanwege de toegankelijkheid, het hergebruik en de efficiëntie van de code. 
+3. Consistente indentatie en opmaak:
+Ik heb de HTML- en CSS-code netjes geïmplementeerd en gestructureerd, wat de leesbaarheid en onderhoudbaarheid verbetert.
 
 ## Gebruikte code
 Hieronder kan je een voorbeeld zien van een van de lijnen code waarin deze regels in voorkomen.
