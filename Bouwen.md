@@ -492,8 +492,8 @@ document.querySelectorAll(".sidebarexit").forEach((button, index) => {
 </details>
 
 ## Gekozen code conventies
-Nadat wij allemaal voorbeelden en regels hebben opgezocht die ons geschikt lijken voor onze eigen conventie, hebben wij uiteindelijk de volgende regels meegenomen in onze eigen code. 
-1. Elementen moeten op een juiste manier worden afgesloten
+Nadat we allerlei voorbeelden en regels hadden opgezocht die ons geschikt leken voor onze eigen conventie, hebben wij uiteindelijk de volgende regels meegenomen in onze eigen code. 
+1. Elementen moeten op een juiste manier worden afgesloten. Hieronder een voorbeeld waaruit blijkt wat goed en niet goed is. Zorg ervoor dat je dus bijvoorbeeld geen onnodige spaties toevoegt binnen je code.
 
     
 juist
@@ -510,10 +510,9 @@ onjuist
 
 
 
-2. Gebruik HTML voor zijn doel. Gebruik elementen waarvoor ze zijn gemaakt. Gebruik bijvoorbeeld kopelementen voor kopteksten, p-elementen voor alinea's, a-elementen voor ankers, enz. Dit is belangrijk vanwege de toegankelijkheid, het hergebruik en de efficiëntie van de code. 
-3. Consistente indentatie en opmaak:
-Ik heb de HTML- en CSS-code netjes geïmplementeerd en gestructureerd, wat de leesbaarheid en onderhoudbaarheid verbetert.
-4. Gebruik geen hoofdletters en kapitalen gebruiken in je code
+2. Gebruik HTML voor het juiste doel. Dat betekent onder andere dat je elementen moet gebruiken waarvoor ze zijn gemaakt. Gebruik bijvoorbeeld kopelementen voor kopteksten, p-elementen voor alinea's, a-elementen voor ankers, enz. Dit is belangrijk vanwege de toegankelijkheid, het hergebruik en de efficiëntie van de code. 
+3. Zorg dat je gebruik maakt van consistente indentatie en opmaak binnen de layout. De HTML- en CSS-code moeten netjes worden geïmplementeerd en gestructureerd, wat de leesbaarheid zou moeten verbeteren. 
+4. Gebruik geen hoofdletters in je code! 
     
     juist
     
@@ -538,7 +537,7 @@ Ik heb de HTML- en CSS-code netjes geïmplementeerd en gestructureerd, wat de le
     }
     ```
 
-5. Verder is het belangrijk dat alle id's en classes logische namen krijgen. Het zou dan betekenen dat je dus moet specificeren per onderdeel, zodat alles logisch onder elkaar kan staan
+5. Verder is het belangrijk dat alle id's en classes logische namen krijgen. Het zou dan betekenen dat je dus moet specificeren per onderdeel, zodat alles logisch onder elkaar kan staan.
 
 ## Gebruikte code
 Hieronder kan je een voorbeeld zien van een van de lijnen code waarin deze regels in voorkomen.
