@@ -3,6 +3,7 @@ Na de analyse fase zijn we overgegaan tot het ontwerpen van de redesign. Het ont
 
 <details>
 <summary>schetsen van Nadira</summary>
+<img width="414" alt="Schermafbeelding 2023-09-29 om 16 28 23" src="https://github.com/Naddybs/the-client-website-FUNDA/assets/144009698/35f9ce5f-d007-404c-8f24-9f3af084ba00">
 
 <img width="1019" alt="Schermafbeelding 2023-09-29 om 16 11 39" src="https://github.com/Naddybs/the-client-website-FUNDA/assets/144009698/cd01d334-f77e-4f8a-9ebb-03728ea04747">
 
