@@ -1,6 +1,8 @@
 # Sprint Review 1
 
-Op 12 oktober 2023 hebben we onze sprint review gehouden bij het Funda hoofdkantoor. Tijdens deze review hebben we onze user stories, presentatie en website getoond en waardevolle feedback ontvangen. Enkele belangrijke punten die naar voren kwamen, zijn:
+Op 12 oktober 2023 hebben we onze sprint review gehouden bij het Funda hoofdkantoor. We kregen een warm welkom met gratis croissantjes, fruit en drinken. Dit is natuurlijk al een fijne start. Het kantoor was goed te bereiken, want deze lag dicht bij het Centraal Station. Het was een erg mooie werkomgeving (we kregen op het einde ook nog een uitgebreide rondleiding) en er waren zelfs leerlingen die geinspireerd raakten om wellicht in de toekomst aan de slag te gaan bij Funda. Toen wij allemaal ons plekje hadden gevonden was het tijd voor de sprint review. Tijdens een sprint review kan je goed laten zien wat jij hebt gemaakt, maar het is ook een fijn moment om feedback te krijgen op je werk. Zo weet je een beetje of je op de goede weg zit. Voor onze eerste sprint review hebben wij een presentatie gemaakt waarin wij ons proces hebben laten zien, de website hebben getoond en tevens hebben we uitgelegd hoe we de opdracht hebben geinterpreteerd aan de hand van de gekozen user-stories. Hiervoor hebben wij waardevolle feedback ontvangen en de belangrijke punten staan hieronder. 
+
+## Feedback 
 
 - **Pagina-titel**: Het voorstel is om de pagina de naam "Bewaarde huizen" te geven, wat de meest prominente titel van de website zou moeten zijn, met gebruik van `h1` of `h2`, in plaats van "Mijn Lijsten".
 
@@ -22,7 +24,7 @@ Op 12 oktober 2023 hebben we onze sprint review gehouden bij het Funda hoofdkant
 
 Dit zijn de belangrijkste punten die tijdens de sprint review naar voren kwamen en die we zullen overwegen voor verdere ontwikkeling en verbetering van de website.
 
-# code review opdrachtgever
+# Code review opdrachtgever
 Wij hebben gevraagd aan de opdrachtgevers of zij ook feedback kunnen geven aan onze code. Hieronder kan je zien wat ze hebben gereageerd.
 
 _Geschreven door Lars Schuitema_
