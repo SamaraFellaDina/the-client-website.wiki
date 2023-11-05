@@ -1,7 +1,7 @@
-De projectbriefing vond plaats op 25 september 2023. Tijdens deze sessie kwam het projectteam bijeen om de doelstellingen en belangrijkste belangrijke mijlpalen van het project te bespreken. De briefing diende als een gelegenheid om te zorgen voor een duidelijk begrip van de projectverwachtingen.
+De projectbriefing vond plaats op 25 september 2023. Tijdens deze sessie kwam het projectteam bijeen om de doelstellingen en belangrijkste mijlpalen van het project te bespreken. De briefing diende als een gelegenheid om met elkaar duidelijk de projectverwachtingen te bespreken.
 
-Hierin zijn de volgende punten besproken:
-- projectdoelen en doelstellingen.
+Hierbij zijn de volgende punten aan bod gekomen:
+- Projectdoelen en doelstellingen.
 - Rollen en verantwoordelijkheden van teamleden.
 - Project tijdlijn.
 - Communicatie- en samenwerkingshulpmiddelen.
@@ -10,7 +10,7 @@ Hierin zijn de volgende punten besproken:
 ## Briefing notities:
 <img width="429" alt="Schermafbeelding 2023-09-29 om 15 09 07" src="https://github.com/Naddybs/the-client-website-FUNDA/assets/144009698/b6cf43f1-1f0d-4f77-b5f6-907c8f1aa970">
 
-Na de briefing heb ik gezamenlijk met mijn groepje een debriefing geschreven en opgestuurd naar de opdrachtgever.
+Na de briefing hebben wij als groep gezamenlijk een debriefing geschreven en vervolgens hebben wij dit opgestuurd naar de opdrachtgever.
 
 ## Debriefing
 
@@ -18,15 +18,19 @@ https://docs.google.com/document/d/1AXKeYSlXRyAJiB0gvNykdByx6nWyuumdOAydwhWOQuc/
 
 ### 1. Briefing
 
-zijn er toekomst plannen en of functies in ontwikkeling die invloed gaan hebben op de favoriete pagina van jullie website?
+Hieronder zie je de conversatie die er is geweest tussen de opdrachtgever en -nemer. 
 
-We willen dus een functie implementeren waarbij mensen in een lijst kunnen werken om samen te kijken welke keuzes het beste bij hun past. Daarnaast zijn wij ook veel bezig met bugs en de site makkelijker toegankelijk te maken op het google web.
-hoe word omgegaan met verwijdere , verkochte of oude en inactieve huizen die jullie klanten hadden toegevoegd?
+FDND groepje: "Zijn er toekomstplannen en/of functies in ontwikkeling die invloed gaan hebben op de 'favorieten-pagina' van jullie website?"
 
-De makelaar probeert die altijd zo lang mogelijk op de website te houden op de site, wegens promotie en reclame. Echter komt er uiteindelijk te staan wat de status is van het huis. Naarmate word die ook van de site gehaald, maar dat kan soms ook even duren. Als bewoner van een huis kan je ook aangeven dat je momenteel in een huis woont wat wordt aangeboden op de site, dan word het ook verwijderd.
-zijn er veel voorkomende klachten betreffende de pagina die jullie krijgen van klanten waar wij extra aandacht aan moeten geven als we te werk gaan aan de pagina?
+Opdrachtgever Funda: "We willen dus een functie implementeren waarbij mensen in een lijst kunnen werken om samen te kijken welke keuzes het beste bij hun past. Daarnaast zijn wij ook veel bezig met bugs en de site makkelijker toegankelijk te maken op het Google web."
 
-Er moet meer rekening worden gehouden met mensen die samen een huis willen zoeken. Wij kwamen er snel achter dat mensen die serieus naar een huis aan het zoeken zijn een functie zoeken waarbij ze gemakkelijk samen een lijst kunnen maken met bewaarde posts van huizen.
+FDND groepje: "Hoe wordt er dan omgegaan met verwijderde, verkochte of oude en inactieve huizen die jullie klanten hadden toegevoegd?"
+
+Opdrachtgever: "De makelaar probeert die altijd zo lang mogelijk op de website te houden op de site, wegens promotie en reclame. Echter komt er uiteindelijk te staan wat de status is van het huis. Naarmate van tijd wordt die van de site gehaald, maar dat kan soms ook even duren. Als bewoner van een huis kan je ook aangeven dat je momenteel in een huis woont dat wordt aangeboden op de site en dan wordt het ook verwijderd."
+
+FDND groepje: "Zijn er veel voorkomende klachten betreffende de pagina die jullie krijgen van klanten waar wij extra aandacht aan moeten geven als we te werk gaan aan de pagina?"
+
+Opdrachtgever: "Er moet meer rekening worden gehouden met mensen die samen een huis willen zoeken. Wij kwamen er snel achter dat mensen die serieus naar een huis aan het zoeken zijn een functie zoeken waarbij ze gemakkelijk samen een lijst kunnen maken met bewaarde posts van huizen."
 
 ### 1. Contactgegevens - (Riley)
 
@@ -47,26 +51,27 @@ Email : Zishan@funda.nl
 
 ### 2. Achtergrondinformatie (Jasper)
 
-Funda is een Nederlands bedrijf dat in 2001 werd opgericht en zijn hoofdkantoor heeft in Amsterdam. Het bedrijf is gespecialiseerd in het aanbieden van online vastgoeddiensten en fungeert als een toonaangevend platform voor het kopen, verkopen en huren van onroerend goed in Nederland. Funda biedt een breed scala aan diensten aan, waaronder de mogelijkheid om huizen en appartementen te zoeken en te vergelijken, informatie over de vastgoedmarkt, hypotheekberekeningen en advies, en zelfs het plaatsen van advertenties voor vastgoedprofessionals.
+Funda is een Nederlands bedrijf dat in 2001 werd opgericht en het hoofdkantoor bevindt zich in Amsterdam. Het bedrijf is gespecialiseerd in het aanbieden van online vastgoeddiensten en fungeert als een toonaangevend platform voor het kopen, verkopen en huren van onroerend goed in Nederland. Funda biedt een breed scala aan diensten aan, waaronder de mogelijkheid om huizen en appartementen te zoeken en te vergelijken, informatie over de vastgoedmarkt te bieden, hypotheekberekeningen en advie te geven en er worden zelfs advertenties geplaatst van advertenties voor vastgoedprofessionals.
 
-Een van de unique selling points van Funda is de uitgebreide en actuele database met vastgoed lijsten, waardoor gebruikers gemakkelijk kunnen zoeken naar beschikbare huizen en appartementen. Daarnaast biedt Funda gedetailleerde informatie over de buurt en omgeving van de vastgoedobjecten, wat helpt bij het nemen van weloverwogen beslissingen. Het platform heeft ook handige tools voor het berekenen van hypotheekkosten, waardoor het een all-in-one bestemming is voor mensen die op zoek zijn naar onroerend goed.
+Een van de 'unique selling points' van Funda is de uitgebreide en actuele database met vastgoed lijsten, waardoor gebruikers gemakkelijk kunnen zoeken naar beschikbare huizen en appartementen. Daarnaast biedt Funda gedetailleerde informatie over de buurt en omgeving van de vastgoedobjecten, wat helpt bij het nemen van weloverwogen beslissingen. Het platform heeft ook handige tools voor het berekenen van hypotheekkosten, waardoor het een all-in-one bestemming is voor mensen die op zoek zijn naar onroerend goed.
 
 Enkele belangrijke mijlpalen voor Funda zijn onder meer de lancering van de mobiele app in 2010, die gebruikers in staat stelde om onderweg vastgoedinformatie te raadplegen, en de groei van het platform tot een van de meest bezochte websites in Nederland voor vastgoedinformatie. Funda heeft ook verschillende samenwerkingen met vastgoedprofessionals en heeft door de jaren heen zijn aanbod uitgebreid om aan de steeds veranderende behoeften van de vastgoedmarkt te voldoen, waardoor het een essentiële bron is geworden voor iedereen die betrokken is bij onroerendgoedtransacties in Nederland.
 
 ### 3. Opdrachtomschrijving (Sammy)
 
-Funda wil graag een redesign van de sectie saved houses. Zo willen ze een collaboratieve functie waarmee je met twee personen ook bewaarde posts van huizen met elkaar kan delen. Dit is handig voor mensen die samen een kamer zoeken. Denk aan twee partners die samen willen wonen, of aan drie kamergenoten die samen naar een nieuw appartement aan het zoeken zijn.
+Funda wil graag een redesign van de sectie 'saved houses'. Zo willen ze een collaboratieve functie waarmee je met twee personen ook bewaarde posts van huizen met elkaar kan delen. Dit is handig voor mensen die samen een kamer zoeken. Denk aan twee partners die samen willen wonen, of aan drie kamergenoten die samen naar een nieuw appartement aan het zoeken zijn.
 
 Daarnaast willen ze de pagina ook een redesign geven die bij de collaboratieve functie past, zodat het aansluit op de User Experience.
 
 #### User Stories
 
-Als gebruiker wil je graag verschillende dingen terugzien die de functie van deze pagina juist naar voren brengen.
+Als gebruiker wil je graag verschillende dingen terugzien die de functie van een pagina juist naar voren brengen.
 
-Je wilt als gebruiker graag al je opgeslagen huizen terugvinden en daarover een algemene indruk krijgen welke huizen je het meest gepast vindt.
-Je wilt duidelijk alle belangrijke details kunnen zien die bij het huis horen. Denk aan specificaties zoals de omtrek, aantal kamers, de prijs en meer.
-Als gebruiker wil jij je eigen waardering geven aan een huis om zo meer controle te hebben over de kwaliteit en waarde van het huis die persoonlijk meer waardering hebben.
-Je wilt als gebruiker eigen lijsten van huizen kunnen creëren en het kunnen delen met anderen om samen (asynchroon) huizen te kiezen die in de smaak vallen.
+- Je wilt als gebruiker graag al je opgeslagen huizen terugvinden en daarover een algemene indruk krijgen welke huizen je het meest gepast vindt.
+- Je wilt duidelijk alle belangrijke details kunnen zien die bij het huis horen. Denk aan specificaties zoals de omtrek, aantal kamers, de prijs en meer.
+- Als gebruiker wil jij je eigen waardering geven aan een huis om zo meer controle te hebben over de kwaliteit en waarde van het huis die persoonlijk meer waardering hebben.
+- Je wilt als gebruiker eigen lijsten van huizen kunnen creëren en het kunnen delen met anderen om samen (asynchroon) huizen te kiezen die in de smaak vallen.
+
 Huidige vormgeving
 Bij de huidige pagina kan je simpelweg verschillende huizen bewaren die worden gesorteerd op een aantal punten. De functie die deze pagina nu beheert zijn dingen als een post van een huis bewaren, het notities geven en het een aantal sterren geven. Met deze drie functies kan je gemakkelijk zien welke posts het meest in de smaak vallen. Naast dat deze functies worden weergegeven, worden ook bepaalde specificaties weergeven over het huis. De straat, postcode, huur (p/m), de grootte in vierkante meters en de hoeveelheid kamers worden in dit venster weergegeven.
 
@@ -74,29 +79,24 @@ Bij de huidige pagina kan je simpelweg verschillende huizen bewaren die worden g
 
 <img width="441" alt="saved houses page" src="https://lh3.googleusercontent.com/18KYIjwdGqqZXLg4Ga1hc4EVbh6lYuvsZ7M81ICdLUoRrfKZ38Yx3URHb-gHz4sfjXeSwLNS2nxmgn6nTtgmb6i__gZRIwNmEU2nR6eUjB-42QoeFbeZ3elyr6zFMARoNdS3UdjQMvRf7IgimUWyh3I">
 
-Weergave van aantal bewaarde huizen: De pagina laat bovenaan (net onder de header) hoeveel huizen je hebt opgeslagen op je eigen account.
 
-Filteren op volgorde: Je kan de volgorde wijzigen naar een bepaalde specificatie, op deze pagina staat die nu op bewaardatum. Hij sorteert hem nu dus op de meest recente datum tot de oudste. Je kan de pagina ook op een andere factor sorteren namelijk:
-
-Object Score : Waardering die wordt gegeven door gebruiker
-Datum: Op welke datum het is bewaard hij is geplaatst
-Plaats: gesorteerd op naam van plaats en op volgorde van postcode.
-Postcode: Gesorteerd op volgorde van postcode.
-Adres: Op volgorde geplaatst van straat. Alfabetische volgorde
-Vraagprijs: Gesorteerd op vraagprijs van laag naar hoog.
-Huurprijs: Gesorteerd op huurprijs van laag naar hoog.
-Gebruiksoppervlakte: Gesorteerd op grootte van gebruiksoppervlakte.
-Perceeloppervlakte: Gesorteerd op grootte van perceeloppervlakte.
-Kamers: Gesorteerd op het aantal kamers.
-Weergave van makelaars(bedrijf): Je kan gemakkelijk zien via welke partij het huis wordt verkocht. Je kan hierbij ook het desbetreffende logo zien.
-
-Waardering geven aan post: Je kan een post een waardering geven door een aantal sterren te geven aan de post. Zo kan je gemakkelijk zien of het huis in de smaak valt
-
-Verwijderen van een bewaarde post: Je kan bewaarde posts ook weer verwijderen van de pagina. Dat is bijvoorbeeld handig als die toch niet helemaal in de smaak valt.
-
-Specificaties als prijs, omtrek, aantal kamers, straat, en postcode: Je kan gemakkelijk alle belangrijke data zien naast de foto van het huis.
-
-Een persoonlijke score en notitie toevoegen: Je kan een specifieke waardering geven en daarnaast een notitie plaatsen.
+- Weergave van aantal bewaarde huizen: De pagina laat bovenaan (net onder de header) hoeveel huizen je hebt opgeslagen op je eigen account.
+- Filteren op volgorde: Je kan de volgorde wijzigen naar een bepaalde specificatie, op deze pagina staat die nu op bewaardatum. Hij sorteert hem nu dus op de meest recente datum tot de oudste. Je kan de pagina ook op een andere factor sorteren namelijk:
+- Object Score : Waardering die wordt gegeven door gebruiker
+- Datum: Op welke datum het is bewaard hij is geplaatst
+- Plaats: gesorteerd op naam van plaats en op volgorde van postcode.
+- Postcode: Gesorteerd op volgorde van postcode.
+- Adres: Op volgorde geplaatst van straat. Alfabetische volgorde
+- Vraagprijs: Gesorteerd op vraagprijs van laag naar hoog.
+- Huurprijs: Gesorteerd op huurprijs van laag naar hoog.
+- Gebruiksoppervlakte: Gesorteerd op grootte van gebruiksoppervlakte.
+- Perceeloppervlakte: Gesorteerd op grootte van perceeloppervlakte.
+- Kamers: Gesorteerd op het aantal kamers.
+- Weergave van makelaars(bedrijf): Je kan gemakkelijk zien via welke partij het huis wordt verkocht. Je kan hierbij ook het desbetreffende logo zien.
+- Waardering geven aan post: Je kan een post een waardering geven door een aantal sterren te geven aan de post. Zo kan je gemakkelijk zien of het huis in de smaak valt
+- Verwijderen van een bewaarde post: Je kan bewaarde posts ook weer verwijderen van de pagina. Dat is bijvoorbeeld handig als die toch niet helemaal in de smaak valt.
+- Specificaties als prijs, omtrek, aantal kamers, straat, en postcode: Je kan gemakkelijk alle belangrijke data zien naast de foto van het huis.
+- Een persoonlijke score en notitie toevoegen: Je kan een specifieke waardering geven en daarnaast een notitie plaatsen.
 
 <img width="441" alt="saved houses page" src="https://lh3.googleusercontent.com/UqvjGrKnUR15-PGAgOIcA5yfw585X-lzk-glS2vG-ZacMImDoDDDmMb7d5HLYQeGl0VaEc_zQWZmWgeqNQdHqsdlG9FqtccQ7dSIHyIcqk6hQjdCBd23MMipbNjXyKbyW9hs28Aa1hKpnfFp8-iTg8Y">
 
@@ -136,50 +136,49 @@ Kort gezegd houden wij de huisstijl van Funda erg goed aan, dingen als kleuren e
 
 ### 7. Randvoorwaarden - (Nadira)
 
-Wat is de planning van het project
 Over 11 weken willen wij dat dit project zo goed als afgerond is, zodat wij nog een week de tijd hebben om de laatste puntjes op de i te zetten en de focus te leggen op de weergave van de website. Aan de hand van de DLC en een goede samenwerking werken wij toe naar een hoogwaardige eindoplevering.
 
 Wat is noodzakelijk om te kunnen starten met de opdracht?
-Analyseren wat er nu op de website is, en te bieden heeft qua functies.
-Mogelijke verbeterpunten noteren. Wat moet er anders of wat kunnen we eraan toevoegen? -Schetsen maken of Wireframe gebruiken om een beeld waar te nemen van wat het moet worden.
-Welke teamleden moet je aanstellen?
+
+- Analyseren wat er nu op de website is, en te bieden heeft qua functies.
+- Mogelijke verbeterpunten noteren. Wat moet er anders of wat kunnen we eraan toevoegen? 
+- Schetsen maken of Wireframe gebruiken om een beeld waar te nemen van wat het moet worden.
+- Welke teamleden moet je aanstellen?
 Designers, Frontenders
 
-Wat is het budget en is er voldoende budget?
+- Wat is het budget en is er voldoende budget?
 x
 
-Welke systemen, technieken of expertise zijn nodig?
+- Welke systemen, technieken of expertise zijn nodig?
 HTML, CSS ervaring
 
-Welke specificaties en eisen stelt het bedrijf aan de oplevering?
+- Welke specificaties en eisen stelt het bedrijf aan de oplevering?
 Makkelijkere en overzichtelijkere UX door toe te passen:
 
-overzichtelijkere favorieten pagina waar de opgeslagen huizen staan
+- Overzichtelijkere favorieten pagina waar de opgeslagen huizen staan
 
-Duidelijk de details kunnen zien over de opgeslagen huizen.
+- Duidelijk de details kunnen zien over de opgeslagen huizen.
 
-De bezoeker moet beoordelingspunten kunnen toepassen aan de opgeslagen huizen
+- De bezoeker moet beoordelingspunten kunnen toepassen aan de opgeslagen huizen
 
-De bezoeker kan aangepaste lijsten met beoordeelde huizen gezamenlijk bekijken en
+- De bezoeker kan aangepaste lijsten met beoordeelde huizen gezamenlijk bekijken en aanpassen
 
-aanpassen
-
-Zijn er obstakels denkbaar die extern liggen?
+- Zijn er obstakels denkbaar die extern liggen?
 x
 
 ### 8. Gebruikers van het eindresultaat - (Jasper)
 
 De doelgroep van Funda bestaat voornamelijk uit mensen in Nederland die geïnteresseerd zijn in vastgoed, waaronder:
 
-Potentiële kopers: Mensen die op zoek zijn naar een huis of appartement om te kopen, of ze nu starters op de woningmarkt zijn, gezinnen die op zoek zijn naar een grotere woning, of investeerders die vastgoed willen aanschaffen.
+- Potentiële kopers: Mensen die op zoek zijn naar een huis of appartement om te kopen, of ze nu starters op de woningmarkt zijn, gezinnen die op zoek zijn naar een grotere woning, of investeerders die vastgoed willen aanschaffen.
 
-Verkopers: Personen die hun huis willen verkopen en op zoek zijn naar een platform om hun vastgoedaanbiedingen te plaatsen en te adverteren.
+- Verkopers: Personen die hun huis willen verkopen en op zoek zijn naar een platform om hun vastgoedaanbiedingen te plaatsen en te adverteren.
 
-Huurders: Mensen die op zoek zijn naar huurwoningen of appartementen in Nederland.
+- Huurders: Mensen die op zoek zijn naar huurwoningen of appartementen in Nederland.
 
-Vastgoed Professionals: Makelaars, vastgoed adviseurs en andere professionals in de vastgoedsector die Funda gebruiken om hun vastgoedaanbiedingen te adverteren en om informatie over de vastgoedmarkt te raadplegen.
+- Vastgoed Professionals: Makelaars, vastgoed adviseurs en andere professionals in de vastgoedsector die Funda gebruiken om hun vastgoedaanbiedingen te adverteren en om informatie over de vastgoedmarkt te raadplegen.
 
-Potentiële Hypotheeknemers: Mensen die hypotheek informatie en -advies zoeken in verband met vastgoed aankopen.
+- Potentiële Hypotheeknemers: Mensen die hypotheek informatie en -advies zoeken in verband met vastgoed aankopen.
 
 Kortom, Funda bedient een brede doelgroep van mensen die betrokken zijn bij vastgoedtransacties in Nederland, van huizenkopers en -verkopers tot huurders en vastgoedprofessionals, en biedt diensten en informatie om hen te helpen bij hun vastgoedbeslissingen.
 
