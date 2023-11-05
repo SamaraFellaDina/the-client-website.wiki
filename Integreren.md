@@ -1,4 +1,4 @@
-# Integreren
+## Integreren
 
 ### Integratie van JavaScript en CSS in de HTML-code
 
