@@ -7,16 +7,16 @@ Hierin zijn de volgende punten besproken:
 - Communicatie- en samenwerkingshulpmiddelen.
 - Eventuele specifieke gebruikerseisen.
 
-# Briefing notities:
+## Briefing notities:
 <img width="429" alt="Schermafbeelding 2023-09-29 om 15 09 07" src="https://github.com/Naddybs/the-client-website-FUNDA/assets/144009698/b6cf43f1-1f0d-4f77-b5f6-907c8f1aa970">
 
 Na de briefing heb ik gezamenlijk met mijn groepje een debriefing geschreven en opgestuurd naar de opdrachtgever.
 
-# debriefing
+## Debriefing
 
 https://docs.google.com/document/d/1AXKeYSlXRyAJiB0gvNykdByx6nWyuumdOAydwhWOQuc/edit#heading=h.bmu8v93yxlfm
 
-## 1. briefing
+### 1. Briefing
 
 zijn er toekomst plannen en of functies in ontwikkeling die invloed gaan hebben op de favoriete pagina van jullie website?
 
@@ -28,14 +28,14 @@ zijn er veel voorkomende klachten betreffende de pagina die jullie krijgen van k
 
 Er moet meer rekening worden gehouden met mensen die samen een huis willen zoeken. Wij kwamen er snel achter dat mensen die serieus naar een huis aan het zoeken zijn een functie zoeken waarbij ze gemakkelijk samen een lijst kunnen maken met bewaarde posts van huizen.
 
-## 1. Contactgegevens - (Riley)
+### 1. Contactgegevens - (Riley)
 
 Funda Real Estate B.V
 Piet Heinkade 167
 
 1019 GM Amsterdam
 
-### Contactpersonen
+#### Contactpersonen
 
 Voor / achternaam: Lars Schuitema
 
@@ -45,7 +45,7 @@ Voor / achternaam: Zitshan Khushi Pasha
 
 Email : Zishan@funda.nl
 
-## 2. Achtergrondinformatie (Jasper)
+### 2. Achtergrondinformatie (Jasper)
 
 Funda is een Nederlands bedrijf dat in 2001 werd opgericht en zijn hoofdkantoor heeft in Amsterdam. Het bedrijf is gespecialiseerd in het aanbieden van online vastgoeddiensten en fungeert als een toonaangevend platform voor het kopen, verkopen en huren van onroerend goed in Nederland. Funda biedt een breed scala aan diensten aan, waaronder de mogelijkheid om huizen en appartementen te zoeken en te vergelijken, informatie over de vastgoedmarkt, hypotheekberekeningen en advies, en zelfs het plaatsen van advertenties voor vastgoedprofessionals.
 
@@ -53,13 +53,13 @@ Een van de unique selling points van Funda is de uitgebreide en actuele database
 
 Enkele belangrijke mijlpalen voor Funda zijn onder meer de lancering van de mobiele app in 2010, die gebruikers in staat stelde om onderweg vastgoedinformatie te raadplegen, en de groei van het platform tot een van de meest bezochte websites in Nederland voor vastgoedinformatie. Funda heeft ook verschillende samenwerkingen met vastgoedprofessionals en heeft door de jaren heen zijn aanbod uitgebreid om aan de steeds veranderende behoeften van de vastgoedmarkt te voldoen, waardoor het een essentiële bron is geworden voor iedereen die betrokken is bij onroerendgoedtransacties in Nederland.
 
-## 3. Opdrachtomschrijving (Sammy)
+### 3. Opdrachtomschrijving (Sammy)
 
 Funda wil graag een redesign van de sectie saved houses. Zo willen ze een collaboratieve functie waarmee je met twee personen ook bewaarde posts van huizen met elkaar kan delen. Dit is handig voor mensen die samen een kamer zoeken. Denk aan twee partners die samen willen wonen, of aan drie kamergenoten die samen naar een nieuw appartement aan het zoeken zijn.
 
 Daarnaast willen ze de pagina ook een redesign geven die bij de collaboratieve functie past, zodat het aansluit op de User Experience.
 
-### User Stories
+#### User Stories
 
 Als gebruiker wil je graag verschillende dingen terugzien die de functie van deze pagina juist naar voren brengen.
 
@@ -70,7 +70,7 @@ Je wilt als gebruiker eigen lijsten van huizen kunnen creëren en het kunnen del
 Huidige vormgeving
 Bij de huidige pagina kan je simpelweg verschillende huizen bewaren die worden gesorteerd op een aantal punten. De functie die deze pagina nu beheert zijn dingen als een post van een huis bewaren, het notities geven en het een aantal sterren geven. Met deze drie functies kan je gemakkelijk zien welke posts het meest in de smaak vallen. Naast dat deze functies worden weergegeven, worden ook bepaalde specificaties weergeven over het huis. De straat, postcode, huur (p/m), de grootte in vierkante meters en de hoeveelheid kamers worden in dit venster weergegeven.
 
-### Wat zijn de huidige functies van deze pagina?
+#### Wat zijn de huidige functies van deze pagina?
 
 <img width="441" alt="saved houses page" src="https://lh3.googleusercontent.com/18KYIjwdGqqZXLg4Ga1hc4EVbh6lYuvsZ7M81ICdLUoRrfKZ38Yx3URHb-gHz4sfjXeSwLNS2nxmgn6nTtgmb6i__gZRIwNmEU2nR6eUjB-42QoeFbeZ3elyr6zFMARoNdS3UdjQMvRf7IgimUWyh3I">
 
@@ -102,19 +102,19 @@ Een persoonlijke score en notitie toevoegen: Je kan een specifieke waardering ge
 
 Paginanummer(s): Geeft de (meerdere) paginas weer
 
-### Wat gaan wij veranderen?
+#### Wat gaan wij veranderen?
 
 Zoals wat aan het begin van dit hoofdstuk werd genoemd gaan wij het sectie saved houses (oftewel sectie bewaarde huizen) redesignen. Wij gaan hier kijken naar de wensen van Funda, namelijk dat de user experience goed wordt onderhouden. Zo wil de gebruiker dat jij je opgeslagen huizen gemakkelijk kan terugvinden en algemene informatie kan terugvinden, zodat je een algemene impressie makkelijk kan ontwikkelen. Verder waren er meerdere eisen die je [hier](https://github.com/SamaraFellaDina/the-client-website/wiki/%28De%29Briefing/_edit#user-stories) kan terugvinden wat betreft de User Stories
 
 Ook ziet Funda graag terug dat we een collaboratief en asynchroon product aanleveren die deze pagina handiger en toegankelijker maakt voor meerdere doelgroepen. Het is namelijk de bedoeling dat je op deze pagina niet alleen huizen kan opslaan, waarderen en notities kan plaatsen. Maar ze willen graag een functie erbij maken waarbij je met meerdere gebruikers een lijst kan maken aan bewaarde huizen. Zo kunnen mensen die samen gaan wonen gemakkelijk kijken wat hun wensen zijn en of ze snel iets tegenkomen wat hun interesse wekt.
 
-## 4. Aanleiding (Nadira)
+### 4. Aanleiding (Nadira)
 
 Waarom willen ze dat de website nu aangepast wordt? Wat is de aanleiding ervoor?
 
 Bij Funda heb je de functie om huizen waar je geïnteresseerd in bent op te slaan in je favorieten. Dit zou verbeterd kunnen worden tot een meer informatierijke en samenwerkende ervaring voor de bezoeker. Bij Funda maak je een van de belangrijkste beslissingen in je leven en daarom willen wij het proces zo gemakkelijk mogelijk maken voor de bezoeker en de ondersteuning bieden die er nodig is. Dit kunnen we doen door de functies uit te breiden op de pagina waar de gebruiker huizen heeft opgeslagen. De opdrachtgever heeft onderzoek gedaan en is er achter gekomen dat deze functie nog te weinig gebruikt wordt of te weinig voldoet aan de wensen van de gebruiker.
 
-## 5. Doelstelling (Riley)
+### 5. Doelstelling (Riley)
 
 Wat houdt meer collaboratief in qua design? Wat bedoelen ze ermee!
 
@@ -122,19 +122,19 @@ Doelstelling:
 
 De doelstelling van funda om hun favoriete pagina een make-over te geven, richt zich op het stimuleren van meer samenwerking tussen gebruikers op hun platform. Met ‘’meer’’ collaboratie bedoelt funda dat de gebruikers de mogelijkheid krijgen om hun accounts met elkaar te kunnen linken. Dit betekent dat individuele gebruikers hun interesses kunnen delen en koppelen aan die van andere naast dat ze hun account alleen aan elkaar kunnen verbinden. Op deze manier kunnen mensen die vergelijkbare huizen en vastgoed voorkeuren hebben, hun favoriete eigendommen ontdekken en delen. Het doel is om een meer interactieve en sociale ervaring te bieden , waarbij gebruikers samen kunnen werken om huizen te vinden die aan hun collectieve interesses voldoen. Dit zal niet alleen de gebruikersbetrokkenheid vergroten, maar ook de zoek- en ontdekkingservaring op funda verrijken.
 
-## 6. Oplevering (Sammy & Nadira)
+### 6. Oplevering (Sammy & Nadira)
 
-### **Beschrijf exact wat er wordt opgeleverd (product/dienst)**
+#### **Beschrijf exact wat er wordt opgeleverd (product/dienst)**
 
 De kern van de oplevering is de introductie van de samenwerkingsfunctie. Dit zou gebruikers in staat stellen om opgeslagen huizen etc te delen met anderen. Gebruikers kunnen bijvoorbeeld lijsten met huurwoningen, koopwoningen of andere objecten delen met familieleden, vrienden of huisgenoten. Om samenwerking mogelijk te maken, moeten gebruikers profielen aanmaken of inloggen om hun gedeelde objecten te beheren. Gebruikers moeten natuurlijk ook op de hoogte worden gesteld wanneer er wijzigingen worden aangebracht in de gedeelde lijsten. Dit kan dan door bijvoorbeeld push/e-mailmeldingen. Gebruikers zouden ook hun voorkeursobjecten gemakkelijk kunnen vinden dit zou dan gedaan moeten worden via een verbeterde zoek- en filterfunctionaliteit. Ook willen wij werken aan een herontwerp van de layout van de site, op een overzichtelijke en visueel aandachttrekkende manier. Onder andere wordt dit gedaan door middel van kleurenschema's, lettertypen en grafische elementen.Tot slot moet het ook toegankelijk zijn via de mobiele versie en de app.
 
-### Welke tone of voice hanteer je? Huisstijl?
+#### Welke tone of voice hanteer je? Huisstijl?
 
 De huisstijl van Funda wordt hier natuurlijk staande gehouden, het gaat inmiddels ook over de juiste diensten hanteren voor dit bedrijf. Naast dat natuurlijk de juiste kleuren, vormen en uiting wordt gebruikt, kunnen we eventueel dingen gaan uittesten. Deze elementen zullen wel binnen het kader vallen binnen Funda, maar kunnen een vertoning hebben die het bedrijf (waarschijnlijk) niet eerder heeft gezien. Denk aan dingen als slagschaduwen, knoppen met een andere uiting, of net andere functies die anders ogen dan de originele uiting.
 
 Kort gezegd houden wij de huisstijl van Funda erg goed aan, dingen als kleuren en vormen worden niet gemakkelijk gewijzigd met elementen waarmee de huisstijl niet bekend is. Wel zijn we erg creatief met de gegeven huisstijl, zoals de opdrachtgever eerder ons heeft uitgelegd.
 
-## 7. Randvoorwaarden - (Nadira)
+### 7. Randvoorwaarden - (Nadira)
 
 Wat is de planning van het project
 Over 11 weken willen wij dat dit project zo goed als afgerond is, zodat wij nog een week de tijd hebben om de laatste puntjes op de i te zetten en de focus te leggen op de weergave van de website. Aan de hand van de DLC en een goede samenwerking werken wij toe naar een hoogwaardige eindoplevering.
@@ -167,7 +167,7 @@ aanpassen
 Zijn er obstakels denkbaar die extern liggen?
 x
 
-## 8. Gebruikers van het eindresultaat - (Jasper)
+### 8. Gebruikers van het eindresultaat - (Jasper)
 
 De doelgroep van Funda bestaat voornamelijk uit mensen in Nederland die geïnteresseerd zijn in vastgoed, waaronder:
 
@@ -183,9 +183,9 @@ Potentiële Hypotheeknemers: Mensen die hypotheek informatie en -advies zoeken i
 
 Kortom, Funda bedient een brede doelgroep van mensen die betrokken zijn bij vastgoedtransacties in Nederland, van huizenkopers en -verkopers tot huurders en vastgoedprofessionals, en biedt diensten en informatie om hen te helpen bij hun vastgoedbeslissingen.
 
-## 9. Relatie met andere projecten - (Sammy)
+### 9. Relatie met andere projecten - (Sammy)
 
-### Is het onderdeel van een groter systeem of website?
+#### Is het onderdeel van een groter systeem of website?
 
 In hoofdstuk 3 (opdrachtomschrijving) wordt een toelichting gegeven van de verschillende functies van de pagina. Daarin komt informatie terug die oorspronkelijk uit een groter project komt, namelijk de website zelf. De pagina waaraan wij gaan werken is een extensie voor het algemene gebruik van de site. Zo is de informatie oorspronkelijk van een andere pagina, namelijk de pagina waar je alle resultaten ziet.
 
@@ -198,14 +198,14 @@ Hier zie je de pagina waar de advertenties oorspronkelijk komen te staan.
 Dit is de pagina waar alle bewaarde advertenties worden opgeslagen.
 
 Zo zie je dat er verschillende informatie naar boven komt. Dingen als de prijs, de makelaar, de straat en de postcode.
-# mindmap
+## Mindmap
 In deze fase hebben we ook een mindmap gemaakt om onze gedachten te structureren en verschillende aspecten van het project te visualiseren. We hebben brainstormsessies gehouden om creatieve ideeën te bedenken voor het ontwerp van onze website.
 
 Onze brainstormsessies hebben geresulteerd in de eerste schetsen en concepten voor de website.
 
 <img width="536" alt="Schermafbeelding 2023-09-29 om 15 40 42" src="https://github.com/Naddybs/the-client-website-FUNDA/assets/144009698/88fb3794-439b-4797-b7da-44b460f75b22">
 
-# feedback
+## Feedback
 Nadat we de gehele briefing hebben opgesteld, hebben wij een mail verstuurd. 
 
 <img width="627" alt="Schermafbeelding 2023-09-29 om 15 20 29" src="https://github.com/Naddybs/the-client-website-FUNDA/assets/144009698/24f69919-09c8-43c7-b7c0-2a5d0c7bb7d2">
@@ -221,7 +221,7 @@ Hier hebben wij als volgt een terugkoppeling op gekregen van de opdrachtgevers:
 * De volgende keer moeten wij een duidelijkere tijdlijn hanteren
 * Beter verdiepen in de specifiekere doelgroepen
 
-## Debriefing:
+### Debriefing:
 
 <details>
 <summary> Hier vind je de gehele briefing</summary>
@@ -240,7 +240,7 @@ Hierdoor kunnen wij onze werkwijze aanpassen op de feedback en beginnen aan een 
 </details>
 
 <details>
-<summary>oude Briefing</summary>
+<summary>Oude Briefing</summary>
 
 https://docs.google.com/document/d/1AXKeYSlXRyAJiB0gvNykdByx6nWyuumdOAydwhWOQuc/edit#heading=h.bmu8v93yxlfm
 
