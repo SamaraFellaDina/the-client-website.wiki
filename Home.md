@@ -1,10 +1,12 @@
-Welcome to the the-client-website wiki!
+_Welkom bij de wiki die gemaakt is om de verschillende opdrachten uit sprint 2 te beschrijven. Sammy, Nadira, Riley, Sascha en Jasper werken in meerdere sprints samen aan een opdracht dat is afgegeven door een echte opdrachtgever, namelijk Funda. Funda is een platform dat gebruikers in staat stelt om huizen, panden en parkeerplekken te vinden voor koop, huur, verkoop of verhuur. Hoewel er dagelijks talloze enthousiaste frontenders werken aan de website van Funda, konden ze goed onze hulp gebruiken. Wij kregen namelijk een vraagstuk opgelegd waarbij er aan ons team gevraagd werd om een oplossing te zoeken voor een meer collaboratief design bij het opslaan van de 'bewaarde huizen'-pagina._
 
-Sprint 2 - The Client
+_De opdracht die Funda aan ons team heeft gegeven is om hun bewaarde huizen-pagina aan te passen. Deze pagina biedt de gebruikers de mogelijkheid om huizen op te slaan die hun interesse wekken._
 
-In deze sprint werken Sammy, Nadira, Riley, Sascha, en Jasper samen aan een opdracht van Funda. Funda is een platform dat gebruikers in staat stelt om huizen, panden en parkeerplekken te vinden voor koop, huur, verkoop of verhuur. De opdracht die Funda aan ons team heeft gegeven is om hun bewaarde huizen-pagina aan te passen/herontwerpen. Deze pagina biedt de gebruikers de mogelijkheid on huizen op te slaan die hun interesse wekken.
+_Funda heeft ons team de specifieke taak gegeven om deze pagina te herontwerpen. Het doel is dus om een meer collaboratief ontwerp te creëren, waarbij gebruikers asynchroon bewaarde huizen kunnen delen met anderen. Dit nieuwe ontwerp zal het delen en samenwerken tussen gebruikers verbeteren._
 
-Funda heeft ons team de specifieke taak gegeven om deze pagina te herontwerpen. Het doel is om een meer collaboratief ontwerp te creëren, waarbij gebruikers asynchroon bewaarde huizen kunnen delen met anderen. Dit nieuwe ontwerp zal het delen en samenwerken tussen gebruikers verbeteren.
+
+***
+
 
 ## Navigeer door deze wiki heen. 
 
