@@ -43,13 +43,13 @@ Waarna ik daar nog een duidelijke breakdown schets van heb gemaakt om goed te zi
 <details>
 <summary>schetsen van Sascha</summary>
 
-#### Lo-fi schetsen
+**Lo-fi schetsen**
 Allereest heb ik hele primitieve schetsen (lo-fi) gemaakt om een algemeen beeld te krijgen van het idee dat ik wilde ontwerpen. 
 
 ![IMG_7479](https://github.com/SamaraFellaDina/the-client-website/assets/144007519/ff20a800-4203-4c6e-8290-77f060ebfb86)
 ![IMG_7478](https://github.com/SamaraFellaDina/the-client-website/assets/144007519/58d20ffc-4d24-42f9-a8ac-9bdc1de01a1f)
 
-#### Hi-fi schetsen
+**Hi-fi schetsen**
 Vervolgens moesten we meerdere schetsen maken (divergeren) om meerdere ideeen te krijgen over het ontwerp. Hierbij moesten de schetsen meer hi-fi zijn waarbij er ook meer kleur en meer elementen toe werden gevoegd.
 
 ![IMG_7480](https://github.com/SamaraFellaDina/the-client-website/assets/144007519/630fb601-3846-4f79-bcc4-38e54020cd21)
@@ -57,7 +57,7 @@ Vervolgens moesten we meerdere schetsen maken (divergeren) om meerdere ideeen te
 
 Het idee is dat iemand een bord kan aanmaken met meerdere personen die je kan toevoegen vanuit linked in. Net zoals Pinterest is vervolgens het idee dat mensen een account hebben en samen dingen (in ons geval bewaarde huizen) kunnen verzamelen.
 
-#### Breakdownschets
+**Breakdownschets**
 Ten slotte de breakdownschets. Hierbij is te zien welk element in de schets wat is in code. Dit is handig om te weten voor wanneer je de schets in code wil omzetten.
 
 ![IMG_7482](https://github.com/SamaraFellaDina/the-client-website/assets/144007519/91e35816-9ade-44c7-b40c-d9977c101281)
