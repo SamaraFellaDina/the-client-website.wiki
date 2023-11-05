@@ -1,8 +1,8 @@
-# Sprint Review 1
+## Sprint Review 1 - Wat is er besproken?
 
 Op 12 oktober 2023 hebben we onze sprint review gehouden bij het Funda hoofdkantoor. We kregen een warm welkom met gratis croissantjes, fruit en drinken. Dit is natuurlijk al een fijne start. Het kantoor was goed te bereiken, want deze lag dicht bij het Centraal Station. Het was een erg mooie werkomgeving (we kregen op het einde ook nog een uitgebreide rondleiding) en er waren zelfs leerlingen die geinspireerd raakten om wellicht in de toekomst aan de slag te gaan bij Funda. Toen wij allemaal ons plekje hadden gevonden was het tijd voor de sprint review. Tijdens een sprint review kan je goed laten zien wat jij hebt gemaakt, maar het is ook een fijn moment om feedback te krijgen op je werk. Zo weet je een beetje of je op de goede weg zit. Voor onze eerste sprint review hebben wij een presentatie gemaakt waarin wij ons proces hebben laten zien, de website hebben getoond en tevens hebben we uitgelegd hoe we de opdracht hebben geinterpreteerd aan de hand van de gekozen user-stories. Hiervoor hebben wij waardevolle feedback ontvangen en de belangrijke punten staan hieronder. 
 
-## Feedback 
+### Feedback opdrachtgever
 
 - **Pagina-titel**: Het voorstel is om de pagina de naam "Bewaarde huizen" te geven, wat de meest prominente titel van de website zou moeten zijn, met gebruik van `h1` of `h2`, in plaats van "Mijn Lijsten".
 
@@ -24,21 +24,21 @@ Op 12 oktober 2023 hebben we onze sprint review gehouden bij het Funda hoofdkant
 
 Dit zijn de belangrijkste punten die tijdens de sprint review naar voren kwamen en die we zullen overwegen voor verdere ontwikkeling en verbetering van de website.
 
-# Code review opdrachtgever
+### Code review opdrachtgever
 Wij hebben gevraagd aan de opdrachtgevers of zij ook feedback kunnen geven aan onze code. Hieronder kan je zien wat ze hebben gereageerd.
 
 _Geschreven door Lars Schuitema_
-## Aanpak code review
+### Aanpak code review
 Voor deze code review heb ik me uitsluitend gericht op de code en niet op de functionerende applicatie. Hierbij heb ik geen rekening gehouden met de specifieke user stories die in de briefing zijn vastgesteld. Het is belangrijk op te merken dat er mogelijk aspecten zoals toegankelijkheid (accessibility) zijn die momenteel niet de hoogste prioriteit hebben, maar die ik wel in deze review heb opgenomen. Het is aan jullie om de verschillende onderdelen te prioriteren, zodat eventuele feedback geen obstakel vormt voor het behalen van jullie deadlines. Voel je vrij om feedback die niet relevant is voor jullie situatie niet over te nemen.
 
-### HTML
+#### HTML
 - Het lijkt erop dat `<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">` niet wordt toegepast, aangezien jullie de huisstijl-font `ProximaNova` gebruiken. Als deze niet wordt gebruikt, verwijder dan deze onnodige code.
 - Zorg ervoor dat het `alt` attribuut van afbeeldingen relevante waarden bevat. `funda_4` lijkt niet relevant. Voor het logo hebben jullie al een passend `alt` attribuut gebruikt: `logo funda`. Het `alt` attribuut biedt alternatieve tekst die wordt weergegeven wanneer de afbeelding van het `<img>` element niet wordt geladen. [Bron](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/alt)
 - Ik zie verschillende benaderingen voor het benoemen van class namen, zoals `sec1`, `sidebarexit`, `ht2`, en `house-text`. Overweeg om een CSS-conventie te kiezen, zoals BEM, om consistente en begrijpelijke classnamen toe te passen. BEM is een voorbeeld, maar op hun website worden ook andere methodologien toegelicht. [Bron](https://getbem.com/introduction/)
 - Het HTML-element `<hr>` is verouderd en zou niet moeten worden gebruikt in nieuwe websites. [Bron](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/hr)
 - Overweeg daadwerkelijke funda-links te gebruiken voor andere pagina's in plaats van `#` als de waarde van het `href` attribuut, zodat de applicatie een echtere gebruikerservaring biedt.
 
-### CSS
+#### CSS
 - Overweeg bij een `:hover` state, zoals bij de `like`-knop, ook `:focus` te implementeren. Dit is vooral belangrijk voor toegankelijkheid en hoewel dit wellicht in toekomstige lessen wordt behandeld, is het goed om je er nu al bewust van te zijn.
 - Wees voorzichtig met het gebruik van `100vw` en overweeg alternatieve oplossingen. Gebruik bijvoorbeeld `width: 100%;` indien nodig. In veel gevallen wordt dit automatisch afgehandeld bij gebruik van flexbox of andere opmaakmethoden.
 - Verwijder ongebruikte selectors, zoals bijvoorbeeld `#add`.
@@ -73,7 +73,7 @@ Denk erover om herhaalde code te vereenvoudigen. Dit zou de leesbaarheid en effi
 }
 ```
 
-### JavaScript
+#### JavaScript
 In een complexere app wil je ook de event listeners weer weggooien met `removeEventListener` i.v.m. memory management / performance.
 
 Overweeg `classList` te gebruiken voor het togglen van de popup, zodat je geen dependency hebt op de CSS
@@ -91,7 +91,7 @@ likeButtons.forEach((button) => {
 });
 ```
 
-### Assets
+#### Assets
 - Zorg voor consistente naamgeving in de folder structuur. Gebruik voor het gemak lowercase `Fonts` -> `fonts`
 - Overweeg de `Logo's` folder te hernoemen naar `images` en verplaats de andere afbeeldingen in deze directory, zodat alle afbeeldingen op 1 logische plek worden opgeslagen
 - Voorkom onnodig dubbele directories. Een voorbeeld is de `Fonts` directory die ook weer in `/funda/fonts` zit. Dit geldt voor alle directories, maar ook eventueel dubbele bestanden
