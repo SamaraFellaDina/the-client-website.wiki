@@ -1,4 +1,4 @@
-# Bouwen
+## Bouwen
 
 In deze fase zijn we begonnen met het bouwen van de nieuwe saved houses section op basis van ons ontwerp.
 
@@ -8,7 +8,7 @@ In deze fase zijn we begonnen met het bouwen van de nieuwe saved houses section 
 
 </details>
 
-# Code conventies
+## Code conventies
 Als onderdeel van het bouwproces kregen we de opdracht om verschillende code conventies op te zetten om iedereen in eenzelfde html en css stijl te laten werken. Een code conventie is eigenlijk een soort afspraak die je maakt met al je groepsleden/developers over het schrijven van je code. Welke kleur gebruik je bijvoorbeeld of hoe beschrijf je je ID's. Elk persoon binnen ons groepje heeft vijf conventies gevonden die ze belangrijk vinden om te gebruiken. Uiteindelijk zijn er vijf gekozen voor het hele groepje om rekening mee te houden. 
 Alle conventies per persoon zijn hieronder te zien.
 
