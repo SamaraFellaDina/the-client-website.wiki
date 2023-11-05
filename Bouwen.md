@@ -1,4 +1,4 @@
-## Bouwen
+### Bouwen
 
 In deze fase zijn we begonnen met het bouwen van de nieuwe saved houses section op basis van ons ontwerp.
 
@@ -538,6 +538,3 @@ onjuist
     ```
 
 5. Verder is het belangrijk dat alle id's en classes logische namen krijgen. Het zou dan betekenen dat je dus moet specificeren per onderdeel, zodat alles logisch onder elkaar kan staan.
-
-## Gebruikte code
-Hieronder kan je een voorbeeld zien van een van de lijnen code waarin deze regels in voorkomen.
